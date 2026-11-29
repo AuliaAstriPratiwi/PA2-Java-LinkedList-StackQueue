@@ -1,1 +1,1 @@
-# PA2-Java-LinkedList-StackQueue
+# PA2-Java-Perpustakaan-LinkedList
